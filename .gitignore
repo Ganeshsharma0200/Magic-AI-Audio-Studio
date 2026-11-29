@@ -1,0 +1,39 @@
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+environments/
+
+# Downloaded models and cloned upstream repositories
+models/
+model_cache/
+repositories/
+
+# Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local data, outputs, logs, and databases
+datasets/
+outputs/
+projects/
+voice_library/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local credentials and machine-specific files
+.env*
+!.env.example
+*.pem
+*.key
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

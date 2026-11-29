@@ -1,0 +1,86 @@
+{
+  "lock_version": "1.0.0",
+  "generated_at": "2026-11-29",
+  "environments": {
+    "env_backend": {
+      "python": "3.11",
+      "packages": {
+        "fastapi": ">=0.92.0,<1.0.0",
+        "uvicorn": ">=0.17.6,<1.0.0",
+        "pydantic": ">=1.10.4,<3.0.0",
+        "httpx": ">=0.23.3",
+        "numpy": ">=1.26.0",
+        "scipy": ">=1.11.0",
+        "pydub": ">=0.25.1",
+        "soundfile": ">=0.12.1",
+        "pyloudnorm": ">=0.1.1",
+        "pedalboard": ">=0.9.9",
+        "huggingface-hub": ">=0.24.0",
+        "psutil": ">=5.9.8"
+      }
+    },
+    "env_ace_step": {
+      "python": "3.11",
+      "installer": "uv sync",
+      "repo": "https://github.com/ace-step/ACE-Step-1.5.git",
+      "cuda": "cu124"
+    },
+    "env_chatterbox": {
+      "python": "3.11",
+      "repo": "https://github.com/resemble-ai/chatterbox.git",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "torchaudio": "2.6.0+cu124",
+        "chatterbox-tts": "editable"
+      }
+    },
+    "env_rvc": {
+      "python": "3.11",
+      "repo": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI.git",
+      "packages": {
+        "torch": "2.7.1+cu118",
+        "torchaudio": "2.7.1+cu118",
+        "faiss-cpu": ">=1.7.4",
+        "praat-parselmouth": ">=0.4.3",
+        "pyworld": ">=0.3.4"
+      }
+    },
+    "env_demucs": {
+      "python": "3.11",
+      "repo": "https://github.com/facebookresearch/demucs.git",
+      "packages": {
+        "torch": "2.6.0+cu124",
+        "torchaudio": "2.6.0+cu124",
+        "demucs": "4.0.1"
+      }
+    },
+    "env_whisper": {
+      "python": "3.11",
+      "repo": "https://github.com/SYSTRAN/faster-whisper.git",
+      "packages": {
+        "faster-whisper": ">=1.1.0",
+        "ctranslate2": ">=4.5.0"
+      }
+    },
+    "env_heartmula": {
+      "python": "3.11",
+      "repo": "https://github.com/HeartMuLa/heartlib.git",
+      "optional": true
+    },
+    "env_openvoice": {
+      "python": "3.10",
+      "repo": "https://github.com/myshell-ai/OpenVoice.git",
+      "optional": true
+    },
+    "env_f5_tts": {
+      "python": "3.11",
+      "repo": "https://github.com/SWivid/F5-TTS.git",
+      "optional": true
+    },
+    "env_audiocraft": {
+      "python": "3.10",
+      "repo": "https://github.com/facebookresearch/audiocraft.git",
+      "optional": true
+    }
+  }
+}
